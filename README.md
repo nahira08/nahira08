@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="./banner.png" alt="Original anime hacker illustration" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,50:E60012,100:171717&height=200&section=header&text=NAHIRAA.exe&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%20CONNECTED&descSize=18&descAlignY=62" alt="Nahiraa.exe — Player Connected" />
 
-<h1>NAHIRAA.exe — PLAYER CONNECTED</h1>
+
 
 <strong>DATA SCIENCE · NETWORKING · CREATIVE TECHNOLOGY</strong>
 
